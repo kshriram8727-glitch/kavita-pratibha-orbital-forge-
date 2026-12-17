@@ -1,0 +1,8 @@
+{
+  "name": "Orbital Forge",
+  "description": "3D Space Exploration & Web Design Studio with interactive Three.js cosmos, gravitational lensing, and transparent INR website packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
